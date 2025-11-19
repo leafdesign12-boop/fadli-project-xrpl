@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimoni | KinclongWash - Cuci Motor Profesional</title>
+  <style>
+     * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+       body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #2d9cdb;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            background: #2d9cdb;
+            color: #ffffff;
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            margin-left: 20px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin-right: 20px;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+    section.testimoni {
+      padding: 60px 20px;
+      background-color: #ffffff;
+      text-align: center;
+      flex-grow: 1;
+    }
+
+    section.testimoni h2 {
+      color: #2d9cdb;
+      font-size: 2em;
+      margin-bottom: 40px;
+    }
+
+    .testi {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .card {
+      width: 280px;
+      background-color: #f9f9f9;
+      padding: 25px 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 3px solid #2d9cdb;
+      transition: transform 0.3s ease;
+    }
+
+    .card img:hover {
+      transform: scale(1.05);
+    }
+
+    .card p {
+      font-style: italic;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .card h4 {
+      color: #2d9cdb;
+    }
+
+    footer {
+      background-color: #2d9cdb;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🚿 KinclongWash</div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="testimoni.html">Testimoni</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="testimoni" class="testimoni">
+    <h2>Testimoni Pelanggan</h2>
+    <div class="testi">
+      <div class="card">
+        <img src="download (2).jfif" alt="Testimoni 1">
+        <p>"Motorku jadi kinclong banget! Cepat dan rapi!"</p>
+        <h4>– Dandi, Pelanggan Setia</h4>
+      </div>
+      <div class="card">
+        <img src="sss.jfif" alt="Testimoni 2">
+        <p>"Harga bersahabat tapi hasil luar biasa, recommended!"</p>
+        <h4>– Akbar, Pelanggan Baru</h4>
+      </div>
+      <div class="card">
+        <img src="download (1).jfif" alt="Testimoni 3">
+        <p>"Pelayanan ramah, tempatnya bersih, dan hasilnya mantap."</p>
+        <h4>– Fathir, Rider Harian</h4>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 KinclongWash | Cuci Motor Profesional
+  </footer>
+</body>
+</html>
